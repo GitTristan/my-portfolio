@@ -35,7 +35,7 @@ export default function Hero() {
                 href="/#work"
                 className="border-hairline-strong bg-background hover:border-primary hover:text-primary rounded border px-6 py-3 text-sm font-bold tracking-wider transition-colors"
               >
-                View Work
+                View Projects
               </SectionLink>
               <a
                 href={profile.resume}

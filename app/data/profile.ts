@@ -1,8 +1,8 @@
 export const profile = {
   name: "Tristan Parrish",
   initials: "TP",
-  title: "Full-Stack Developer",
-  tagline: "Building reliable, maintainable web applications.",
+  title: "Cybersecurity, IAM & Software",
+  tagline: "I build, support, and troubleshoot technical systems.",
   email: "tristan@parrish.work",
   // Canonical host for metadata and social previews. NEXT_PUBLIC_SITE_URL
   // overrides it, which is only useful for testing previews on another host.
@@ -12,32 +12,36 @@ export const profile = {
   // resume, replace that file and keep the name.
   resume: "/Tristan_Parrish_Resume.pdf",
   description:
-    "Full-stack developer building web applications with TypeScript, React, Next.js, and PostgreSQL.",
+    "Technical professional with experience across cybersecurity, identity and access management, enterprise support, and software development.",
   about: [
-    "I'm a full-stack developer who builds web applications with TypeScript, React, Next.js, and PostgreSQL. I also have a Bachelor's degree in Cybersecurity and professional experience with enterprise systems and integrations.",
-    "I currently run Parrish Design, where I design, develop, and deploy custom websites and full-stack web applications for businesses. My work ranges from high-performance business websites to complex SaaS applications incorporating authentication, databases, payment processing, content management systems, APIs, and serverless infrastructure. One of those, PermitFalcon, collects public permit data from county sources on a schedule and makes it searchable, with Postgres row level security separating each organization's data.",
-    "Previously, I worked at KnowBe4, where I gained hands-on experience troubleshooting enterprise environments including Microsoft Entra ID, Active Directory, Google Workspace, LDAP/LDAPS, SSL/TLS, permissions, and email infrastructure.",
-    "I enjoy solving complex technical problems and building software that people can depend on.",
+    "I'm a technical professional with experience across cybersecurity, identity and access management, enterprise support, and software development.",
+    "Previously, I worked at KnowBe4, where I supported enterprise administrators and worked extensively with Microsoft Entra ID, Active Directory, Microsoft 365, Google Workspace, and other enterprise environments. My work included diagnosing authentication and application-access issues, troubleshooting SAML and OAuth 2.0 integrations, SCIM provisioning, Conditional Access, enterprise applications, permissions, and other identity-related configuration problems.",
+    "I also run Parrish Design, where I design, build, deploy, and maintain websites and web applications for businesses. That work has given me hands-on experience with application development, APIs, authentication, databases, cloud infrastructure, monitoring, testing, and production troubleshooting.",
+    "The common thread through both sides of my background is problem solving. I enjoy taking something that is not working, narrowing down the possible causes, finding the root issue, and building or implementing a reliable solution.",
   ],
   // Closes the About section, so the kind of role being sought is stated
   // near the top of the page and not only in Contact at the bottom.
-  seeking: "I'm open to full-time roles in software engineering.",
+  seeking:
+    "I'm open to a full-time technical role where I can contribute to a team, continue developing deeper expertise, and take ownership of meaningful work.",
   contactIntro:
-    "I'm open to software engineering opportunities, especially full-stack web development.",
+    "I'm open to full-time opportunities in cybersecurity, identity and access management, technical support and engineering, and software development.",
 };
 
 export const highlights = [
   {
-    value: "4+ years",
-    label: "Building websites, applications, and tools for businesses",
+    value: "Enterprise Identity",
+    label:
+      "Microsoft Entra ID, Active Directory, SAML, OAuth 2.0, SCIM, and Conditional Access",
   },
   {
-    value: "Full-stack",
-    label: "React, Next.js, TypeScript, PostgreSQL, and Cloudflare",
+    value: "Technical Support",
+    label:
+      "Enterprise troubleshooting, root-cause analysis, and technical documentation",
   },
   {
-    value: "CI/CD",
-    label: "Automated testing and monitoring with Vitest, Sentry, and GitHub Actions",
+    value: "Software Development",
+    label:
+      "TypeScript, React, Next.js, PostgreSQL, APIs, and cloud infrastructure",
   },
   {
     value: "Bachelor's",
@@ -47,23 +51,23 @@ export const highlights = [
 
 export const focusAreas = [
   {
-    name: "Application Development",
+    name: "Identity & Access Management",
     description:
-      "Building reliable, maintainable web applications with TypeScript, React, Next.js, and PostgreSQL, backed by automated tests and monitoring.",
+      "Working with Microsoft Entra ID, Active Directory, enterprise applications, SAML, OAuth 2.0, SCIM provisioning, Conditional Access, permissions, and authentication.",
   },
   {
-    name: "APIs & Integrations",
+    name: "Technical Troubleshooting",
     description:
-      "Connecting applications to third-party APIs, payment providers, content management systems, and external data sources.",
+      "Diagnosing complex issues across identity, applications, APIs, integrations, cloud environments, networking, email, and production systems.",
   },
   {
-    name: "Cloud & Infrastructure",
+    name: "Software Development",
     description:
-      "Working with cloud and edge platforms, serverless applications, DNS, APIs, application configuration, and production deployments.",
+      "Building reliable web applications with TypeScript, React, Next.js, PostgreSQL, APIs, automated testing, and monitoring.",
   },
   {
-    name: "Secure Development",
+    name: "Systems & Integrations",
     description:
-      "Applying a cybersecurity background to authentication, authorization, and how applications handle user data.",
+      "Connecting and supporting enterprise applications, cloud services, APIs, identity systems, third-party platforms, and production infrastructure.",
   },
 ];

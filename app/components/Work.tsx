@@ -6,7 +6,7 @@ import Section, { CellGrid, Subheading, TagList } from "./Section";
 
 export default function Work() {
   return (
-    <Section id="work" index="03" title="Work">
+    <Section id="work" index="03" title="Projects">
       <Subheading className="mb-6">What I&apos;ve Built</Subheading>
       <CellGrid items={builds} />
 

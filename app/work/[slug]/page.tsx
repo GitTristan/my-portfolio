@@ -63,7 +63,7 @@ export default async function CaseStudyPage({
               aria-hidden="true"
               className="size-4 transition-transform group-hover:-translate-x-0.5"
             />
-            All Work
+            All Projects
           </Link>
 
           <p className="text-primary mt-10 font-mono text-sm">
@@ -162,7 +162,7 @@ export default async function CaseStudyPage({
               aria-hidden="true"
               className="size-4 transition-transform group-hover:-translate-x-0.5"
             />
-            All Work
+            All Projects
           </Link>
           <Link href={`/work/${next.slug}`} className="group sm:text-right">
             <span className="text-muted block font-mono text-xs tracking-widest uppercase">
