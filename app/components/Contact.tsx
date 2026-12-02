@@ -18,6 +18,9 @@ export default function Contact() {
   return (
     <Section id="contact" index="06" title="Contact">
       <p className="text-xl/8 text-pretty">{profile.contactIntro}</p>
+      <p className="text-muted mt-5 text-lg/8 text-pretty">
+        {profile.contactLocation}
+      </p>
 
       <a
         href={`mailto:${profile.email}`}

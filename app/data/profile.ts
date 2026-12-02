@@ -8,9 +8,6 @@ export const profile = {
   // overrides it, which is only useful for testing previews on another host.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://parrish.work",
   linkedin: "https://www.linkedin.com/in/tristan-parrish",
-  // The PDF in /public that the hero's download button serves. To update the
-  // resume, replace that file and keep the name.
-  resume: "/Tristan_Parrish_Resume.pdf",
   description:
     "Technical professional with experience across cybersecurity, identity and access management, enterprise support, and software development.",
   about: [
@@ -25,6 +22,9 @@ export const profile = {
     "I'm open to a full-time technical role where I can contribute to a team, continue developing deeper expertise, and take ownership of meaningful work.",
   contactIntro:
     "I'm open to full-time opportunities in cybersecurity, identity and access management, technical support and engineering, and software development.",
+  // Shown under contactIntro in the Contact section.
+  contactLocation:
+    "I'm relocating to Nashville, Tennessee, and am also open to remote opportunities.",
 };
 
 export const highlights = [
